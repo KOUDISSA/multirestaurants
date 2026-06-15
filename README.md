@@ -13,7 +13,8 @@ Each restaurant has its own menu, cart, orders and staff.
 - Python 3
 - Django
 - Django REST Framework
-- MySQL
+- Djoser
+- SQLite 3
 
 ---
 
